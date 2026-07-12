@@ -1,0 +1,638 @@
+/* =====================================
+   Google Font & Reset
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* =====================================
+   CSS Variables
+===================================== */
+
+:root{
+
+    --primary:#4f46e5;
+    --primary-hover:#4338ca;
+
+    --secondary:#6366f1;
+
+    --success:#10b981;
+
+    --danger:#ef4444;
+
+    --warning:#f59e0b;
+
+    --white:#ffffff;
+
+    --light:#f4f7fb;
+
+    --gray:#94a3b8;
+
+    --text:#1f2937;
+
+    --shadow:0 8px 25px rgba(0,0,0,.08);
+
+    --radius:14px;
+
+}
+
+/* =====================================
+   Layout
+===================================== */
+
+body{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/* =====================================
+   Sidebar
+===================================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    padding:30px 20px;
+
+}
+
+.sidebar h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:var(--primary);
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    padding:14px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.sidebar li:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.sidebar .active{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* =====================================
+   Main Area
+===================================== */
+
+.main{
+
+    flex:1;
+
+    padding:40px;
+
+}
+
+/* =====================================
+   Header
+===================================== */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+header h1{
+
+    font-size:34px;
+
+    color:var(--text);
+
+}
+
+header p{
+
+    color:gray;
+
+}
+
+#themeBtn{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#themeBtn:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-2px);
+
+}
+
+/* =====================================
+   Search Section
+===================================== */
+
+.topBar{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.topBar input{
+
+    flex:1;
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+.topBar input:focus{
+
+    border:2px solid var(--primary);
+
+}
+
+.topBar button{
+
+    background:var(--success);
+
+    color:white;
+
+    border:none;
+
+    padding:14px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.topBar button:hover{
+
+    transform:translateY(-2px);
+
+    background:#059669;
+
+}
+
+/* =====================================
+   Category Buttons
+===================================== */
+
+.categories{
+
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+.categories button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    background:white;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.categories button:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.categories .active{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* =====================================
+   Bookmark Cards
+===================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:var(--radius);
+
+    padding:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.logo{
+
+    width:60px;
+
+    height:60px;
+
+    background:var(--primary);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:gray;
+
+    margin-bottom:15px;
+
+    word-break:break-word;
+
+}
+
+.card span{
+
+    display:inline-block;
+
+    background:#eef2ff;
+
+    color:var(--primary);
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    margin-bottom:20px;
+
+}
+
+/* =====================================
+   Card Buttons
+===================================== */
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.actions button{
+
+    flex:1;
+
+    border:none;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    color:white;
+
+}
+
+.actions button:nth-child(1){
+
+    background:var(--success);
+
+}
+
+.actions button:nth-child(2){
+
+    background:var(--warning);
+
+}
+
+.actions button:nth-child(3){
+
+    background:var(--danger);
+
+}
+
+.actions button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =====================================
+   Floating Button (Future)
+===================================== */
+
+.floating{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.floating:hover{
+
+    transform:rotate(90deg);
+
+}
+
+/* =====================================
+   Scrollbar
+===================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eee;
+
+}
+
+/* =====================================
+   Animations
+===================================== */
+
+.card{
+
+    animation:fadeUp .5s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================
+   Tablet
+===================================== */
+
+@media(max-width:992px){
+
+    body{
+
+        flex-direction:column;
+
+    }
+
+    .sidebar{
+
+        width:100%;
+
+    }
+
+    .main{
+
+        padding:25px;
+
+    }
+
+}
+
+/* =====================================
+   Mobile
+===================================== */
+
+@media(max-width:768px){
+
+    header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+    .topBar{
+
+        flex-direction:column;
+
+    }
+
+    .categories{
+
+        justify-content:center;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* =====================================
+   Small Mobile
+===================================== */
+
+@media(max-width:480px){
+
+    .main{
+
+        padding:15px;
+
+    }
+
+    .sidebar{
+
+        padding:20px;
+
+    }
+
+    header h1{
+
+        font-size:26px;
+
+    }
+
+    .actions{
+
+        flex-direction:column;
+
+    }
+
+}
